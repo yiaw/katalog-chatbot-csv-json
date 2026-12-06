@@ -1,0 +1,91 @@
+{
+  "meta": {
+    "sumber": "data/contoh_produk.csv",
+    "label_data": "contoh fiktif",
+    "total_produk": 5,
+    "total_ditolak": 0
+  },
+  "ringkasan_kategori": {
+    "makanan": 2,
+    "minuman": 3
+  },
+  "produk": [
+    {
+      "id": "P001",
+      "nama": "Contoh Kopi Susu",
+      "harga": 15000,
+      "kategori": "minuman",
+      "keterangan": "contoh fiktif kopi susu gula aren",
+      "kata_kunci": [
+        "aren",
+        "contoh",
+        "fiktif",
+        "gula",
+        "kopi",
+        "minuman",
+        "susu"
+      ]
+    },
+    {
+      "id": "P002",
+      "nama": "Contoh Matcha Latte",
+      "harga": 20000,
+      "kategori": "minuman",
+      "keterangan": "contoh fiktif matcha susu",
+      "kata_kunci": [
+        "contoh",
+        "fiktif",
+        "latte",
+        "matcha",
+        "minuman",
+        "susu"
+      ]
+    },
+    {
+      "id": "P003",
+      "nama": "Contoh Roti Bakar",
+      "harga": 8500,
+      "kategori": "makanan",
+      "keterangan": "contoh fiktif roti bakar cokelat",
+      "kata_kunci": [
+        "bakar",
+        "cokelat",
+        "contoh",
+        "fiktif",
+        "makanan",
+        "roti"
+      ]
+    },
+    {
+      "id": "P004",
+      "nama": "Contoh Nasi Ayam",
+      "harga": 18000,
+      "kategori": "makanan",
+      "keterangan": "contoh fiktif nasi ayam geprek",
+      "kata_kunci": [
+        "ayam",
+        "contoh",
+        "fiktif",
+        "geprek",
+        "makanan",
+        "nasi"
+      ]
+    },
+    {
+      "id": "P005",
+      "nama": "Contoh Teh Melati",
+      "harga": 7000,
+      "kategori": "minuman",
+      "keterangan": "contoh fiktif teh melati hangat",
+      "kata_kunci": [
+        "contoh",
+        "fiktif",
+        "hangat",
+        "melati",
+        "minuman",
+        "teh"
+      ]
+    }
+  ],
+  "baris_ditolak": []
+}
