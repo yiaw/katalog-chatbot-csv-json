@@ -16,6 +16,16 @@ class T(unittest.TestCase):
     def test_katalog(self):
         p,d=baca_csv(tulis("nama,harga,kategori,keterangan\nContoh Kopi,15000,minuman,enak\n"))
         k=bangun_katalog(p,d,"contoh.csv"); self.assertEqual(k["ringkasan_kategori"]["minuman"],1); self.assertTrue(k["produk"][0]["kata_kunci"])
+    def test_csv_titik_koma_excel(self):
+        p,d=baca_csv(tulis("nama;harga;kategori;keterangan\nContoh Kopi;Rp15.000;minuman;enak; hangat\n"))
+        # keterangan tanpa tanda kutip berisi titik koma = kolom berlebih, ditolak jelas
+        self.assertEqual((len(p),len(d)),(0,1))
+        p,d=baca_csv(tulis('nama;harga;kategori;keterangan\nContoh Kopi;Rp15.000;minuman;"enak; hangat"\n'))
+        self.assertEqual((len(p),len(d)),(1,0)); self.assertEqual(p[0]["harga"],15000)
+        self.assertEqual(p[0]["keterangan"],"enak; hangat")
+    def test_csv_bom_excel(self):
+        p,d=baca_csv(tulis("\ufeffnama,harga,kategori,keterangan\nContoh Kopi,15000,minuman,enak\n"))
+        self.assertEqual((len(p),len(d)),(1,0))
     def test_main(self):
         masuk=tulis("nama,harga,kategori,keterangan\nContoh Kopi,15000,minuman,enak\n")
         keluar=masuk+".json"; self.assertEqual(main([masuk,keluar]),0)

@@ -45,8 +45,13 @@ def parse_harga(nilai, nomor_baris):
 def baca_csv(path):
     produk = []
     ditolak = []
-    with open(path, newline="", encoding="utf-8") as f:
-        reader = csv.reader(f)
+    # utf-8-sig membuang BOM dari Excel; Excel locale Indonesia
+    # mengekspor CSV dengan pemisah titik koma, bukan koma.
+    with open(path, newline="", encoding="utf-8-sig") as f:
+        baris_pertama = f.readline()
+        f.seek(0)
+        pemisah = ";" if baris_pertama.count(";") > baris_pertama.count(",") else ","
+        reader = csv.reader(f, delimiter=pemisah)
         try:
             header = next(reader)
         except StopIteration:

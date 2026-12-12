@@ -11,7 +11,7 @@ python3 generator.py data/contoh_produk.csv output/katalog.json
 python3 -m unittest discover -s tests -v
 ```
 
-Format CSV wajib: header `nama,harga,kategori,keterangan`. Harga boleh `7000`, `8.500`, atau `Rp8.500`. Kode keluar 0 jika semua baris valid, 1 jika ada baris ditolak, 2 jika cara pakai salah.
+Format CSV wajib: header `nama,harga,kategori,keterangan`. Harga boleh `7000`, `8.500`, atau `Rp8.500`. CSV dari Excel locale Indonesia (pemisah titik koma `;`, ada BOM) juga diterima; keterangan yang mengandung titik koma bungkus tanda kutip. Kode keluar 0 jika semua baris valid, 1 jika ada baris ditolak, 2 jika cara pakai salah.
 
 Data di `data/contoh_produk.csv` fiktif berlabel contoh.
 
