@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.svg" alt="Logo katalog-chatbot-csv-json" width="96"></p>
+
 # Katalog Chatbot CSV ke JSON
 
 Produk toko yang disimpan di CSV sederhana diubah menjadi JSON terstruktur siap pakai chatbot, lengkap dengan id produk, kata kunci pencarian sederhana, dan ringkasan jumlah produk per kategori. Baris CSV yang rusak ditolak dengan pesan jelas berisi nomor baris dan sebabnya, disimpan di field `baris_ditolak`, bukan dibuang diam-diam.
