@@ -35,3 +35,18 @@ Keyword search is intentionally simple substring matching, not a search engine. 
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Cek nama produk duplikat
+
+Chatbot menjawab berdasarkan nama produk, jadi nama yang sama di dua baris
+(beda huruf besar/kecil atau spasi berlebih tetap dihitung sama) membuat
+jawaban ambigu. Periksa CSV sebelum membuat JSON:
+
+```bash
+python3 tools/cek_duplikat.py data/contoh_produk.csv
+python3 -m unittest discover -s tests -p 'test_cek_duplikat.py'
+```
+
+Kode keluar 0 berarti bersih, 1 ada duplikat (nama dan nomor barisnya
+dilaporkan), 2 header tidak sesuai. Pemisah koma dan titik koma ekspor
+Excel Indonesia dua-duanya diterima.
