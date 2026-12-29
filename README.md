@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/logo.svg" alt="katalog-chatbot-csv-json logo" width="96"></p>
+<p align="center"><img src="assets/logo.svg" alt="Agora logo" width="96"></p>
 
-# katalog-chatbot-csv-json
+# Agora
 
 Convert a simple product CSV into structured JSON a chatbot can use, with rejected rows reported instead of silently dropped.
 
